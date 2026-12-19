@@ -18,6 +18,7 @@
       --accent-hover: #105344;
       --badge: #e8f4f1;
       --badge-text: #15594c;
+      --error: #a52b2b;
       --shadow: 0 24px 60px rgb(23 33 47 / 10%);
     }
 
@@ -32,6 +33,7 @@
       --accent-hover: #9be6d1;
       --badge: #203d39;
       --badge-text: #b7f0df;
+      --error: #ff9b9b;
       --shadow: 0 24px 60px rgb(0 0 0 / 28%);
     }
 
@@ -123,6 +125,7 @@
     .copy-button:hover { background: var(--accent-hover); transform: translateY(-1px); }
     .status { min-height: 1.4em; margin: 12px 0 0; color: var(--muted); font-size: .88rem; }
     .status[data-kind="success"] { color: var(--accent); }
+    .status[data-kind="error"] { color: var(--error); }
     :focus-visible { outline: 3px solid #e2a43a; outline-offset: 3px; }
 
     @media (max-width: 420px) {
